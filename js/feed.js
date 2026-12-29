@@ -1,4 +1,4 @@
-const VERSION = "20261229d";
+const VERSION = "20261230a";
 
 const { CONTENTS_URL, UPLOAD_URL, filesFromContents, mergeArt, wantsEdit } = await import(
   `./catalog.js?v=${VERSION}`
