@@ -3,6 +3,14 @@
   "items": [
     {
       "type": "video",
+      "src": "assets/art/janice-art-33.mp4",
+      "poster": "assets/posters/janice-art-33.jpg",
+      "width": 784,
+      "height": 1168,
+      "alt": "Video artwork by Janice.art"
+    },
+    {
+      "type": "video",
       "src": "assets/art/janice-art-31.mp4",
       "poster": "assets/posters/janice-art-31.jpg",
       "width": 832,
