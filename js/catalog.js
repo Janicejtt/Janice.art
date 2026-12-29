@@ -5,9 +5,9 @@
  */
 
 export const ART_DIR = "assets/art";
-export const UPLOAD_URL = "https://github.com/Janicejtt/Janice.SI/upload/main/assets/art";
+export const UPLOAD_URL = "https://github.com/Janicejtt/Janice.art/upload/main/assets/art";
 export const CONTENTS_URL =
-  "https://api.github.com/repos/Janicejtt/Janice.SI/contents/assets/art?ref=main";
+  "https://api.github.com/repos/Janicejtt/Janice.art/contents/assets/art?ref=main";
 
 const IMAGE_EXT = new Set(["avif", "gif", "jpeg", "jpg", "png", "svg", "webp"]);
 const VIDEO_EXT = new Set(["m4v", "mov", "mp4", "webm"]);

@@ -1,6 +1,6 @@
-# Janice.SI
+# Janice.art
 
-Personal site for Janice SI: a centered page on black, with her name and a scrolling feed of AI art and videos.
+Personal site for Janice.art: a centered page on black, with her name and a scrolling feed of AI art and videos.
 
 Images and videos in `assets/art` show up on their own. `content/feed.json` is optional: use it for captions, order, alt text, and YouTube, TikTok, or Instagram links. The site does not import posts from X or anywhere else.
 
@@ -16,13 +16,13 @@ Open [http://localhost:8080](http://localhost:8080).
 
 ## Add art
 
-On the live site, open [https://janicejtt.github.io/Janice.SI/?edit](https://janicejtt.github.io/Janice.SI/?edit). Locally that is [http://localhost:8080/?edit](http://localhost:8080/?edit).
+On the live site, open [https://janicejtt.github.io/Janice.art/?edit](https://janicejtt.github.io/Janice.art/?edit). Locally that is [http://localhost:8080/?edit](http://localhost:8080/?edit).
 
-The page remembers edit mode in this browser. A card with a large **+** appears when the feed is empty, and again as the last card once there is art. Visitors never see it. To hide it, open the same address with `?edit=off` (for example `https://janicejtt.github.io/Janice.SI/?edit=off`).
+The page remembers edit mode in this browser. A card with a large **+** appears when the feed is empty, and again as the last card once there is art. Visitors never see it. To hide it, open the same address with `?edit=off` (for example `https://janicejtt.github.io/Janice.art/?edit=off`).
 
 Click **+**. It opens GitHub’s upload page for `assets/art` in a new tab:
 
-[https://github.com/Janicejtt/Janice.SI/upload/main/assets/art](https://github.com/Janicejtt/Janice.SI/upload/main/assets/art)
+[https://github.com/Janicejtt/Janice.art/upload/main/assets/art](https://github.com/Janicejtt/Janice.art/upload/main/assets/art)
 
 Upload images (jpg, png, gif, webp, avif, svg) or videos (`.mp4`, `.mov`, `.webm`). Commit the upload. You do not have to edit a JSON file for those files to appear. The site asks GitHub for the list of files in that folder and adds any that are not already in the feed, including those three video types. A poster image is optional. Without one, the card shows the video’s opening frame. GitHub Pages can take a minute to publish the file; until then the picture is loaded from GitHub directly.
 
