@@ -3,6 +3,38 @@
   "items": [
     {
       "type": "video",
+      "src": "assets/art/janice-art-27.mp4",
+      "poster": "assets/posters/janice-art-27.jpg",
+      "width": 384,
+      "height": 684,
+      "alt": "Video artwork by Janice.art"
+    },
+    {
+      "type": "video",
+      "src": "assets/art/janice-art-28.mp4",
+      "poster": "assets/posters/janice-art-28.jpg",
+      "width": 360,
+      "height": 640,
+      "alt": "Video artwork by Janice.art"
+    },
+    {
+      "type": "video",
+      "src": "assets/art/janice-art-29.mp4",
+      "poster": "assets/posters/janice-art-29.jpg",
+      "width": 672,
+      "height": 448,
+      "alt": "Video artwork by Janice.art"
+    },
+    {
+      "type": "video",
+      "src": "assets/art/janice-art-30.mp4",
+      "poster": "assets/posters/janice-art-30.jpg",
+      "width": 672,
+      "height": 448,
+      "alt": "Video artwork by Janice.art"
+    },
+    {
+      "type": "video",
       "src": "assets/art/janice-art-26.mp4",
       "poster": "assets/posters/janice-art-26.jpg",
       "width": 360,
