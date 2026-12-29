@@ -27,6 +27,14 @@
     },
     {
       "type": "video",
+      "src": "assets/art/janice-art-35.mp4",
+      "poster": "assets/posters/janice-art-35.jpg",
+      "width": 1276,
+      "height": 718,
+      "alt": "Video artwork by Janice.art"
+    },
+    {
+      "type": "video",
       "src": "assets/art/janice-art-27.mp4",
       "poster": "assets/posters/janice-art-27.jpg",
       "width": 384,
